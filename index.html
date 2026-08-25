@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CinePico - Cinema no Cotuca</title>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navegação Secundária/Modais -->
+    <header class="header">
+        <div class="logo">Cine<span>Pico</span></div>
+        <nav class="nav">
+            <ul>
+                <li><a href="#home" class="nav-link active">Início</a></li>
+                <li><a href="#em-cartaz" class="nav-link">Em Cartaz</a></li>
+                <li><a href="#combos" class="nav-link">Combos & Ofertas</a></li>
+                <li><a href="#programacao" class="nav-link">Programação</a></li>
+                <li><a href="#localizacao" class="nav-link">Localização</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Página 1: Home / Hero -->
+    <section id="home" class="page-section active">
+        <div class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">A Melhor Experiência Cinematográfica no Cotuca</h1>
+                <p class="hero-subtitle">Tecnologia de ponta e conforto no coração de Campinas.</p>
+                <a href="#em-cartaz" class="btn btn-primary">Ver Lançamentos</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Página 2: Lançamentos 2º Semestre (Carrossel Infinito de 6 filmes / 4 visíveis) -->
+    <section id="em-cartaz" class="page-section">
+        <h2 class="section-title">Próximos Lançamentos (2º Semestre)</h2>
+        <div class="carousel-container">
+            <button class="carousel-btn prev-btn" id="prevBtn"><i class="fa-solid fa-chevron-left"></i></button>
+            
+            <div class="carousel-track-container">
+                <ul class="carousel-track" id="carouselTrack">
+                    <!-- Cards originais (6 Filmes) -->
+                    <li class="carousel-slide">
+                        <img src="assets/poster1.jpg" alt="Filme 1">
+                        <div class="movie-info">
+                            <h3>Avatar 3</h3>
+                            <span>Estreia: Setembro/2026</span>
+                        </div>
+                    </li>
+                    <li class="carousel-slide">
+                        <img src="assets/poster2.jpg" alt="Filme 2">
+                        <div class="movie-info">
+                            <h3>Coringa 2</h3>
+                            <span>Estreia: Outubro/2026</span>
+                        </div>
+                    </li>
+                    <li class="carousel-slide">
+                        <img src="assets/poster3.jpg" alt="Filme 3">
+                        <div class="movie-info">
+                            <h3>Gladiador II</h3>
+                            <span>Estreia: Novembro/2026</span>
+                        </div>
+                    </li>
+                    <li class="carousel-slide">
+                        <img src="assets/poster4.jpg" alt="Filme 4">
+                        <div class="movie-info">
+                            <h3>Wicked: Parte 1</h3>
+                            <span>Estreia: Novembro/2026</span>
+                        </div>
+                    </li>
+                    <li class="carousel-slide">
+                        <img src="assets/poster5.jpg" alt="Filme 5">
+                        <div class="movie-info">
+                            <h3>Moana 2</h3>
+                            <span>Estreia: Dezembro/2026</span>
+                        </div>
+                    </li>
+                    <li class="carousel-slide">
+                        <img src="assets/poster6.jpg" alt="Filme 6">
+                        <div class="movie-info">
+                            <h3>Sonic 3</h3>
+                            <span>Estreia: Dezembro/2026</span>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <button class="carousel-btn next-btn" id="nextBtn"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <!-- Página 3: Combos e Ofertas -->
+    <section id="combos" class="page-section">
+        <h2 class="section-title">Combos & Snacks</h2>
+        <div class="combos-grid">
+            <div class="combo-card">
+                <img src="assets/combo.jpg" alt="Combo Individual">
+                <h3>Combo Solitário</h3>
+                <p>1 Pipoca Média + 1 Refrigerante 500ml</p>
+                <span class="price">R$ 28,00</span>
+                <button class="btn btn-secondary">Comprar</button>
+            </div>
+            <div class="combo-card highlight">
+                <div class="badge">Mais Vendido</div>
+                <img src="assets/combo.jpg" alt="Combo Casal">
+                <h3>Combo Duplo CinePico</h3>
+                <p>1 Pipoca Grande + 2 Refrigerantes 700ml + 1 M&Ms</p>
+                <span class="price">R$ 45,00</span>
+                <button class="btn btn-primary">Comprar</button>
+            </div>
+            <div class="combo-card">
+                <img src="assets/combo.jpg" alt="Combo VIP">
+                <h3>Combo Epic VIP</h3>
+                <p>1 Pipoca Balde + 2 Bebidas + Nachos com Queijo</p>
+                <span class="price">R$ 60,00</span>
+                <button class="btn btn-secondary">Comprar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Página 4: Programação / Ingressos -->
+    <section id="programacao" class="page-section">
+        <h2 class="section-title">Programação da Semana</h2>
+        <div class="schedule-table">
+            <div class="schedule-row">
+                <span>Avatar 3</span>
+                <span>Sala 1 (IMAX)</span>
+                <div class="times">
+                    <button>14:00</button>
+                    <button>17:30</button>
+                    <button>21:00</button>
+                </div>
+            </div>
+            <div class="schedule-row">
+                <span>Gladiador II</span>
+                <span>Sala 2 (3D)</span>
+                <div class="times">
+                    <button>15:00</button>
+                    <button>18:15</button>
+                    <button>21:30</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Página 5: Localização -->
+    <section id="localizacao" class="page-section">
+        <h2 class="section-title">Onde Estamos</h2>
+        <div class="location-container">
+            <div class="location-info">
+                <h3>CinePico - Campus Cotuca</h3>
+                <p><i class="fa-solid fa-location-dot"></i> R. Culto à Ciência, 177 - Botafogo, Campinas - SP</p>
+                <p><i class="fa-solid fa-clock"></i> Funcionamento: Segunda a Domingo, das 13h às 23h</p>
+            </div>
+            <div class="map-placeholder">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3675.2917549323136!2d-47.0709886237728!3d-22.898929979261895!2m3!1f0!2f0!3f0!2m3!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c8c634b82d9ff1%3A0x6b772428f533a18a!2sCol%C3%A9gio%20T%C3%A9cnico%20de%20Campinas%20-%20UNICAMP!5e0!3m2!1spt-BR!2sbr!4v1700000000000" width="100%" height="300" style="border:0; border-radius: 12px;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 CinePico. Todos os direitos reservados. Localizado no Cotuca - Campinas/SP.</p>
+    </footer>
+
+    <!-- GSAP CDN para animações avançadas -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
